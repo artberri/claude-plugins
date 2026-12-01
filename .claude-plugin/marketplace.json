@@ -22,6 +22,14 @@
 				"url": "https://github.com/artberri/skills.git"
 			},
 			"description": "My everyday agent skills: focused, signed commits; pull request review with Open Code Review; and adapting skill templates to a project."
+		},
+		{
+			"name": "job-search",
+			"source": {
+				"source": "url",
+				"url": "https://github.com/artberri/job-search-skills.git"
+			},
+			"description": "Run a job search from your own Markdown notes: a professional profile, posting evaluation, applications, interview prep and process tracking."
 		}
 	]
 }
